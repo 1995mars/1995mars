@@ -259,7 +259,7 @@
 <use href="#i-scroll" x="242.5" y="508" width="20" height="20" fill="#c2d1e0"/>
 <text x="282.5" y="510" class="strong" fill="#c2d1e0">Quest Hunter</text>
 <path transform="translate(239.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#00b4d8"/><path transform="translate(249.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#1d2936"/><path transform="translate(259.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#1d2936"/>
-<text x="282.5" y="529" class="caption" fill="#c2d1e0">104 / 250</text>
+<text x="282.5" y="529" class="caption" fill="#c2d1e0">106 / 250</text>
 <text x="282.5" y="545" class="code" fill="#718da9">QUESTS CLEARED</text>
 </g>
 <g>
