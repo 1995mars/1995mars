@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 124
+      "value": 121
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 106
+      "value": 108
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-28",
         "cleared": 2,
@@ -455,7 +460,7 @@
     "perfectDays": 15,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 106,
+    "questsDone": 108,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -477,5 +482,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-28T22:44:38.582Z"
+  "syncedAt": "2026-11-29T23:05:50.122Z"
 }
