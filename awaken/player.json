@@ -2,7 +2,7 @@
   "login": "1995mars",
   "level": 9,
   "overall": "S",
-  "overallPercentile": 0.9756092680124061,
+  "overallPercentile": 0.9759388604199701,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 227,
+      "value": 229,
       "rank": "B",
-      "percentile": 0.8375971995457422
+      "percentile": 0.8389815697857783
     },
     {
       "code": "AGI",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 114,
+      "value": 115,
       "rank": "SSS",
-      "percentile": 0.9972111108504734
+      "percentile": 0.9972598751771817
     },
     {
       "code": "CHA",
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 227
+      "value": 229
     },
     {
       "id": "unbroken",
@@ -126,7 +126,7 @@
     {
       "id": "star-collector",
       "tier": 2,
-      "value": 114
+      "value": 115
     },
     {
       "id": "beacon",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 122
+      "value": 123
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 109
+      "value": 110
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-04",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-03",
         "cleared": 1,
@@ -475,7 +480,7 @@
     "perfectDays": 15,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 109,
+    "questsDone": 110,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -497,5 +502,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-03T18:47:16.153Z"
+  "syncedAt": "2026-12-04T23:51:58.342Z"
 }
