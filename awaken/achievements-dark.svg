@@ -229,7 +229,7 @@
 <use href="#i-calendar" x="445" y="432" width="20" height="20" fill="#c2d1e0"/>
 <text x="485" y="434" class="strong" fill="#c2d1e0">Diligent</text>
 <path transform="translate(442 470)" d="M0 3 3 0 6 3 3 6Z" fill="#00b4d8"/><path transform="translate(452 470)" d="M0 3 3 0 6 3 3 6Z" fill="#1d2936"/><path transform="translate(462 470)" d="M0 3 3 0 6 3 3 6Z" fill="#1d2936"/>
-<text x="485" y="453" class="caption" fill="#c2d1e0">123 / 150</text>
+<text x="485" y="453" class="caption" fill="#c2d1e0">121 / 150</text>
 <text x="485" y="469" class="code" fill="#718da9">ACTIVE DAYS</text>
 </g>
 <g>
@@ -292,5 +292,5 @@
 <text x="80" y="605" class="caption" fill="#c2d1e0">7 / 10</text>
 <text x="80" y="621" class="code" fill="#718da9">QUEST KINDS</text>
 </g>
-<text x="820" y="646" class="code" fill="#718da9" text-anchor="end">@1995mars · SYNCED 2026-12-05</text>
+<text x="820" y="646" class="code" fill="#718da9" text-anchor="end">@1995mars · SYNCED 2026-12-06</text>
 </svg>
