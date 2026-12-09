@@ -2,7 +2,7 @@
   "login": "1995mars",
   "level": 9,
   "overall": "S",
-  "overallPercentile": 0.9786330931329378,
+  "overallPercentile": 0.9788775237319659,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 134,
+      "value": 136,
       "rank": "SSS",
-      "percentile": 0.9980013727043114
+      "percentile": 0.9980628604784283
     },
     {
       "code": "CHA",
@@ -126,7 +126,7 @@
     {
       "id": "star-collector",
       "tier": 2,
-      "value": 134
+      "value": 136
     },
     {
       "id": "beacon",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 114
+      "value": 116
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-08",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-07",
         "cleared": 2,
@@ -480,17 +485,12 @@
         "date": "2026-10-09",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-08",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 15,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 114,
+    "questsDone": 116,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -512,5 +512,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-08T05:39:50.743Z"
+  "syncedAt": "2026-12-09T02:31:36.746Z"
 }
