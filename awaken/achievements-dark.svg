@@ -179,7 +179,7 @@
 <use href="#i-star" x="242.5" y="356" width="20" height="20" fill="#00b4d8"/>
 <text x="282.5" y="358" class="strong" fill="#c2d1e0">Star Collector</text>
 <path transform="translate(239.5 394)" d="M0 3 3 0 6 3 3 6Z" fill="#00b4d8"/><path transform="translate(249.5 394)" d="M0 3 3 0 6 3 3 6Z" fill="#00b4d8"/><path transform="translate(259.5 394)" d="M0 3 3 0 6 3 3 6Z" fill="#1d2936"/>
-<text x="282.5" y="377" class="caption" fill="#c2d1e0">136 / 1,000</text>
+<text x="282.5" y="377" class="caption" fill="#c2d1e0">134 / 1,000</text>
 <text x="282.5" y="393" class="code" fill="#718da9">STARS</text>
 </g>
 <g>
@@ -292,5 +292,5 @@
 <text x="80" y="605" class="caption" fill="#c2d1e0">7 / 10</text>
 <text x="80" y="621" class="code" fill="#718da9">QUEST KINDS</text>
 </g>
-<text x="820" y="646" class="code" fill="#718da9" text-anchor="end">@1995mars · SYNCED 2026-12-11</text>
+<text x="820" y="646" class="code" fill="#718da9" text-anchor="end">@1995mars · SYNCED 2026-12-12</text>
 </svg>
