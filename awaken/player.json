@@ -48,7 +48,15 @@
       "percentile": 0.9895707315235431
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "boss-slayer",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-24T21:57:17.927Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -88,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 14
+      "value": 13
     },
     {
       "id": "gate-opener",
@@ -143,12 +151,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 125
+      "value": 126
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 15
+      "value": 16
     },
     {
       "id": "perfect-week",
@@ -158,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 128
+      "value": 131
     },
     {
       "id": "boss-slayer",
-      "tier": 1,
-      "value": 9
+      "tier": 2,
+      "value": 10
     },
     {
       "id": "escape-artist",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 2,
@@ -472,18 +485,14 @@
         "date": "2026-10-25",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-24",
-        "cleared": 3,
-        "total": 3
       }
     ],
-    "perfectDays": 15,
-    "run": 0,
+    "perfectDays": 16,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 128,
+    "questsDone": 131,
     "bosses": [
+      "2026-12-21",
       "2026-12-14",
       "2026-11-23",
       "2026-11-16",
@@ -505,5 +514,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-23T21:55:00.576Z"
+  "syncedAt": "2026-12-24T21:57:17.927Z"
 }
