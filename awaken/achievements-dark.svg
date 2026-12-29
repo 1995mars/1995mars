@@ -179,7 +179,7 @@
 <use href="#i-star" x="242.5" y="356" width="20" height="20" fill="#00b4d8"/>
 <text x="282.5" y="358" class="strong" fill="#c2d1e0">Star Collector</text>
 <path transform="translate(239.5 394)" d="M0 3 3 0 6 3 3 6Z" fill="#00b4d8"/><path transform="translate(249.5 394)" d="M0 3 3 0 6 3 3 6Z" fill="#00b4d8"/><path transform="translate(259.5 394)" d="M0 3 3 0 6 3 3 6Z" fill="#1d2936"/>
-<text x="282.5" y="377" class="caption" fill="#c2d1e0">135 / 1,000</text>
+<text x="282.5" y="377" class="caption" fill="#c2d1e0">136 / 1,000</text>
 <text x="282.5" y="393" class="code" fill="#718da9">STARS</text>
 </g>
 <g>
