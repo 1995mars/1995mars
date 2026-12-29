@@ -2,7 +2,7 @@
   "login": "1995mars",
   "level": 9,
   "overall": "S",
-  "overallPercentile": 0.9789044688665279,
+  "overallPercentile": 0.9790271076210043,
   "layout": "custom",
   "class": {
     "name": "Illusionist",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 134,
+      "value": 135,
       "rank": "SSS",
-      "percentile": 0.9980013727043114
+      "percentile": 0.9980324412209227
     },
     {
       "code": "CHA",
@@ -91,7 +91,7 @@
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 9
+      "value": 7
     },
     {
       "id": "weekend-warrior",
@@ -126,7 +126,7 @@
     {
       "id": "star-collector",
       "tier": 2,
-      "value": 134
+      "value": 135
     },
     {
       "id": "beacon",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 1,
@@ -480,11 +485,6 @@
         "date": "2026-10-29",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-28",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 16,
@@ -514,5 +514,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-27T21:25:21.319Z"
+  "syncedAt": "2026-12-29T01:03:06.292Z"
 }
